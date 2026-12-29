@@ -1,0 +1,9 @@
+fuente,fecha,recuento,que_cuenta
+Censys,2026-11-04,1465,Servidores en ese momento. 493 en PEG Tech y 157 en Yancy.
+SOCRadar,2026-11-04,1852,"Consolas, por su título. El 21 de diciembre, con otro método, ligaba unos 17.800 servidores a ARTEX."
+FBI,2026-11-05,1600,Más de 1.600. Consolas expuestas a principios de noviembre.
+Check Point,2026-11-05,2557,Sistemas; 1.608 seguían vivos. Diez mal configurados dejaron ver las campañas.
+Intezer,2026-11-24,8427,Todas las vistas desde el 1 de junio. Tres cuartas partes en el puerto 8787 y mediana de vida de 8 días.
+"Shodan, puerto 8787",2026-12-27,3353,"Servicios que se identifican como ARTEX, vistos en el último mes."
+"Shodan, todos los puertos",2026-12-27,7641,Lo mismo sin limitar el puerto. Una dirección puede contar varias veces.
+Nodus,2026-12-27,6278,Direcciones distintas al juntar Shodan y las listas públicas.

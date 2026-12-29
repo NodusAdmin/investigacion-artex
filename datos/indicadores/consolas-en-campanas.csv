@@ -1,0 +1,37 @@
+direccion,variante,pais_segun_shodan,red,campana_o_caso
+2.57.122[.]207,ARTEX,Rumanía,TECHOFF SRV LIMITED,Intrusiones con agentes (Arctic Wolf)
+15.235.160[.]67,ScopeWeaver,Singapur,OVH Singapore PTE. LTD,Alerta del regulador financiero de Nueva York
+31.40.205[.]155,ARTEX Pro,Turquía,Merhaba Internet,Tiendas y plataformas de tarjetas
+31.77.170[.]54,ARTEX,Reino Unido,Un particular,Finanzas y juego en línea (Etugen)
+38.60.157[.]51,ARTEX,Tailandia,Kaopu Cloud HK Limited,Universidad de Corea del Sur
+43.135.46[.]124,ARTEX,Hong Kong,"Tencent Building, Kejizhongyi Ave…",Finanzas y juego en línea (Etugen)
+45.95.42[.]53,ARTEX,Países Bajos,TNGNET B.V.,Alerta del regulador financiero de Nueva York
+45.145.12[.]217,ARTEX,Países Bajos,UOWH LLC,Finanzas y juego en línea (Etugen)
+45.145.228[.]25,ARTEX,Hong Kong,LUCIDACLOUD LIMITED,Intrusiones en cuentas de AWS
+45.148.10[.]183,ARTEX,Países Bajos,TECHOFF SRV LIMITED,Intrusiones con agentes (Arctic Wolf)
+45.199.130[.]245,AntiFox,Japón,Zillion Network Inc.,Ataques con marcos ofensivos de IA (Wiz); Alerta del regulador financiero de Nueva York
+45.199.130[.]250,AntiFox,Japón,Zillion Network Inc.,Ataques con marcos ofensivos de IA (Wiz)
+66.42.81[.]86,ARTEX,Estados Unidos,"Vultr Holdings, LLC",Ataques a señuelos y sensores
+80.82.65[.]22,ARTEX,Países Bajos,IP Volume inc,Intrusiones con agentes (Arctic Wolf)
+82.29.53[.]185,ARTEX,Estados Unidos,Hosteons Pte. Ltd.,Ataques con marcos ofensivos de IA (Wiz)
+93.123.109[.]163,AntiFox,Países Bajos,TECHOFF SRV LIMITED,Ataques a señuelos y sensores
+102.220.162[.]119,ARTEX,Nigeria,,Alerta del regulador financiero de Nueva York
+103.122.245[.]194,ARTEX,Tailandia,Worldscope-TH,Tres campañas de delincuentes
+103.122.245[.]199,ARTEX,Tailandia,Worldscope-TH,Tres campañas de delincuentes
+103.122.245[.]215,ARTEX,Tailandia,Worldscope-TH,Tres campañas de delincuentes
+103.122.245[.]218,ARTEX,Tailandia,Worldscope-TH,Tres campañas de delincuentes
+104.168.112[.]237,ARTEX,Estados Unidos,RackNerd LLC,Tres campañas de delincuentes
+108.61.192[.]36,ARTEX,Estados Unidos,,Alerta del regulador financiero de Nueva York
+130.94.108[.]151,ARTEX,Estados Unidos,LIGHT NODE LIMITED,Ataques con marcos ofensivos de IA (Wiz)
+142.86.89[.]21,AntiFox,China,"Tencent Building, Kejizhongyi Ave…",Ataques con marcos ofensivos de IA (Wiz)
+179.43.140[.]215,ARTEX,Panamá,PRIVATE LAYER INC,NemesIIS con FleetAgent V8
+185.177.72[.]50,AntiFox,España,FBW NETWORKS SAS,Ataques a señuelos y sensores
+185.202.103[.]237,ARTEX,Corea del Sur,IP Transit,Pagos del Sudeste Asiático (Silent Push)
+186.244.247[.]196,Marca propia,Brasil,Uscloud Inc,CyberSuperMan contra financieras
+192.236.172[.]197,ARTEX,Estados Unidos,RackNerd LLC,Tres campañas de delincuentes
+192.238.246[.]157,AntiFox,Estados Unidos,SpeedVM Network Group LLC,Ataques con marcos ofensivos de IA (Wiz)
+198.44.51[.]39,ARTEX,Estados Unidos,HostPapa,Proveedores aeroespaciales y de defensa
+204.44.66[.]81,ARTEX,Estados Unidos,RackNerd LLC,Tres campañas de delincuentes
+211.154.22[.]69,ScopeWeaver,China,"Hubei Feixun Network Co., Ltd",Alerta del regulador financiero de Nueva York
+213.111.150[.]229,Marca propia,Ucrania,Virtual Systems LLC,Entidad financiera de EE. UU.
+213.199.49[.]235,Marca propia,Alemania,Contabo GmbH,Intrusiones con agentes (Arctic Wolf)

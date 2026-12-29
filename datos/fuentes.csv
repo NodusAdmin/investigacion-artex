@@ -1,0 +1,32 @@
+fuente,que_aporta,enlace
+Shodan,"Recuentos, fichas y capturas, 27-dic-2026",https://www.shodan.io
+Cloud Security Alliance,Imágenes de Docker con puerta trasera,https://labs.cloudsecurityalliance.org/research/csa-research-note-trojanized-offensive-ai-tooling-20261106-c/
+Zafran,Campaña contra sistemas federales de EE. UU.,https://www.zafran.io/resources/ai-agents-breached-federal-agencies
+Infrawatch,Servidores contra EE. UU.,https://infrawatch.com/blog/artex-us-government-servers-nemesiis
+BleepingComputer,Departamento de Justicia de EE. UU.,https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave
+Cloud News,Venta de direcciones de Vodafone España,https://cloudnews.tech/zegona-monetizes-vodafone-spains-ipv4-while-the-market-presses-and-ipv6-finally-starts-to-take-off/
+Cipher Cortex,"Lista pública de indicadores, licencia MIT",https://github.com/CipherCortex/artex-iocs
+FBI,FLASH-20261113-001,https://www.ic3.gov/csa/2026/261113.pdf
+FBI,Aviso I-120526-PSA,https://www.ic3.gov/PSA/2026/PSA261205
+Microsoft,"Qué hay que saber de ARTEX, 25-nov",https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
+Microsoft,"Storm-0940 y ConnectWise, 21-oct",https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
+Microsoft,"Storm-3358 y el sector financiero, 6-nov",https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/
+CrowdStrike,"VAPOR PANDA, 10-dic",https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/
+SentinelOne,Uso delictivo y de espionaje,https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/
+"Intezer, por The Hacker News",Recuento de consolas,https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+Censys,Recuento y origen,https://censys.com/blog/artex-agentic-asbestos/
+Check Point,Tres campañas por dentro,https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/
+ReversingLabs,"Variantes, iconos y binarios",https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks
+SOCRadar,Servidores contra EE. UU.,https://socradar.io/research/artex-ai-pentest-consoles-us/
+Huntress,Cuatro incidentes,https://www.huntress.com/blog/detecting-artex-intrusions
+andpalmier,Análisis del código,https://andpalmier.com/posts/artex-source-behind-iocs/
+"ReliaQuest, por SecurityBrief",Patrón de nombres,https://securitybrief.com.au/story/reliaquest-spots-artex-naming-pattern-in-ai-attacks
+Datadog,ARTEX en AWS,https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/
+elDiario.es,Quirónsalud,https://www.eldiario.es/tecnologia/ciberataque-ia-quironsalud-roba-correos-pacientes-sanidad-publica_1_13689349.html
+Diário de Notícias,Casos en Portugal,https://www.dn.pt/sociedade/servios-de-informaes-alertam-para-ciberataques-automatizados-por-ia-j-detetados-em-portugal
+RIPE NCC,"Registro, anuncios y traspasos",https://ftp.ripe.net/pub/stats/ripencc/transfers/transfers_latest.json
+GreyNoise,La red de 185.177.72[.]0/24,https://www.labs.greynoise.io/grimoire/2026-03-23-bucklog-k8s/
+NorForge,El operador de tarjetas regalo,https://norforge.com/blog/camouflaged-artex
+Accenture,Wartex y el caso de EE. UU.,https://accenture.github.io/cyber-intelligence/artex-intrusion/
+VulnCheck,"Agentes en señuelos, ArtexFleet-Recon",https://www.vulncheck.com/blog/hunting-for-artex
+James Brine,Ataques a señuelos,https://jamesbrine.com.au/intel/artex/

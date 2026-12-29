@@ -1,0 +1,47 @@
+tactica,tecnica,nombre,quien_la_cita
+Preparación,T1588.002,Obtener capacidades: herramientas,Microsoft
+Preparación,T1588.007,Obtener capacidades: IA,Microsoft
+Reconocimiento,T1594,Buscar en webs de la víctima,Microsoft
+Reconocimiento,T1595,Escaneo activo,FBI y Microsoft
+Acceso inicial,T1078,Cuentas válidas,FBI y Microsoft
+Acceso inicial,T1078.004,Cuentas de nube,FBI y Microsoft
+Acceso inicial,T1133,Servicios remotos externos,FBI
+Acceso inicial,T1190,Explotar una aplicación expuesta,FBI y Microsoft
+Acceso inicial,T1195,Cadena de suministro,FBI
+Acceso inicial,T1199,Relación de confianza,FBI y Microsoft
+Ejecución,T1059,Intérprete de órdenes,FBI y Microsoft
+Ejecución,T1059.001,PowerShell,FBI
+Ejecución,T1651,Órdenes de administración en la nube,Microsoft
+Persistencia,T1098.001,Credenciales de nube añadidas,FBI y Microsoft
+Persistencia,T1505.003,Web shell,FBI y Microsoft
+Persistencia,T1574.001,Carga de DLL,FBI
+Escalada,T1098.003,Roles de nube añadidos,FBI y Microsoft
+Escalada,T1134.001,Suplantar testigos de acceso,FBI
+Evasión,T1036.005,Imitar nombres legítimos,FBI
+Credenciales,T1003.006,DCSync,Microsoft
+Credenciales,T1110.001,Adivinar contraseñas,Microsoft
+Credenciales,T1110.003,Una contraseña contra muchas cuentas,Microsoft
+Credenciales,T1552.001,Credenciales en ficheros,FBI y Microsoft
+Credenciales,T1552.005,Metadatos de la nube,FBI y Microsoft
+Credenciales,T1555,Almacenes de contraseñas,FBI
+Credenciales,T1555.006,Almacenes de secretos en la nube,FBI
+Credenciales,T1558.003,Kerberoasting,FBI y Microsoft
+Credenciales,T1606.002,Falsificar testigos SAML,FBI
+Descubrimiento,T1087.002,Descubrir cuentas de dominio,FBI y Microsoft
+Descubrimiento,T1087.004,Descubrir cuentas de nube,FBI y Microsoft
+Descubrimiento,T1518.001,Descubrir programas de seguridad,FBI
+Descubrimiento,T1580,Descubrir infraestructura de nube,FBI y Microsoft
+Movimiento lateral,T1021,Servicios remotos,Microsoft
+Movimiento lateral,T1021.006,WinRM,FBI
+Movimiento lateral,T1550.002,Pass the Hash,FBI
+Movimiento lateral,T1550.003,Pass the Ticket,FBI
+Recopilación,T1074.002,Preparar datos para sacarlos,FBI
+Recopilación,T1114.002,Correo remoto,FBI
+Recopilación,T1213.006,Bases de datos,Microsoft
+Recopilación,T1530,Datos en la nube,FBI y Microsoft
+Mando y control,T1071.001,Protocolos web,FBI
+Mando y control,T1090,Proxy,FBI y Microsoft
+Mando y control,T1090.003,Proxy de varios saltos,FBI
+Mando y control,T1102.002,Servicios web de terceros,Microsoft
+Mando y control,T1105,Traer herramientas,FBI
+Mando y control,T1572,Túneles,FBI

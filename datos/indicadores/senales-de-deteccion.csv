@@ -1,0 +1,13 @@
+senal,valor,donde_mirar,limite
+Ficheros i<número>_<palabra> y cuentas nobody-i<número>,Alto,"Carpetas temporales, raíz web y altas de usuarios","Acierta cerca del 70 %. Sin el guion bajo, solo el 2 %."
+"Ficheros artx_*, artx*.ps1 y /tmp/zz*.jsp",Alto,"Windows Temp, Users Public y Tomcat","Pocos casos, pero muy claros."
+El servidor web o sqlservr.exe lanza una consola de órdenes,Alto,EDR,No es exclusivo de ARTEX.
+Más de 270 órdenes en una hora,Alto,EDR y registros web,Combinado con otra señal.
+"Agentes artex-readonly, artex-pentest y artex-audit",Alto,"CloudTrail, en AWS",Fáciles de cambiar.
+Agente spa-api-recon,Alto,Registros web,Poco frecuente.
+Agente norma/0.4,Medio,Registros web,Lo envían otros programas.
+Aviso Behavior:Win64/ArtexAI de Defender,Alto,Microsoft Defender,Detección con nombre propio.
+Cabecera X-Artex-Auth: basic,Medio,Tráfico y buscadores,Identifica consolas con contraseña básica; 353 en Shodan el 27 de diciembre.
+Iconos -576220750 y -1898746557,Medio,Buscadores de equipos expuestos,El primero apenas sirve ya: 149 en el mundo y ninguno en España.
+Agente artex-enrich/1.0,Bajo,Registros web,"El código público nunca lo envía, según andpalmier y ReliaQuest. WorkOS y Microsoft sí lo citan."
+Listas de direcciones IP,Bajo,Cortafuegos,"91 % vienen de listas masivas sin contexto. Sirven para buscar hacia atrás, por fechas y con otra señal."

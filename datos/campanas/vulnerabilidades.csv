@@ -1,0 +1,43 @@
+cve,contexto,confianza_de_la_fuente
+CVE-2026-142748,"NemesIIS, en IIS. Corregida el 8 de diciembre",Confirmada
+CVE-2026-133968,MONAI Label. Explotada en un señuelo de Previdian,Confirmada
+CVE-2026-116779,"FreeSWITCH. Intento fallido, según Previdian",Confirmada
+CVE-2026-102490,Zammad. Usada contra DIVD,Confirmada
+CVE-2026-102489,Zammad. Usada contra DIVD,Confirmada
+CVE-2026-90436,"Confluence. Campaña Flyfire, según NetAskari",Sospecha
+CVE-2026-28797,RAGFlow. Vista por AWS,Media
+CVE-2025-54236,SessionReaper. Storm-3358 contra una empresa de pagos,Confirmada
+CVE-2025-3248,Langflow. Vista por AWS y Previdian,Confirmada
+CVE-2023-7028,"GitLab. Storm-3358, según Flare",Confirmada
+CVE-2019-9193,"PostgreSQL. Operador contra EE. UU., según Zafran",Confirmada
+CVE-2017-1000486,"PrimeFaces. Storm-3358, según Flare",Confirmada
+CVE-2026-138294,Vista en señuelos de VulnCheck,Confirmada
+CVE-2026-136536,Vista en señuelos de VulnCheck,Confirmada
+CVE-2026-122051,Vista en señuelos de VulnCheck,Confirmada
+CVE-2026-59822,Citada por Hunt.io en una campaña contra defensa. Explotación sin confirmar,Sospecha
+CVE-2026-37004,Vista en señuelos de VulnCheck,Confirmada
+CVE-2026-33497,Intentos contra señuelos de Previdian,Confirmada
+CVE-2026-12795,Citada por Hunt.io en una campaña contra defensa. Explotación sin confirmar,Sospecha
+CVE-2026-0768,Intentos contra señuelos de Previdian,Confirmada
+CVE-2025-22905,Vista en señuelos de VulnCheck,Confirmada
+CVE-2025-7083,Vista en señuelos de VulnCheck,Confirmada
+CVE-2025-5054,"En servidores de operadores, según SentinelOne",Media
+CVE-2024-36420,Intentos contra señuelos de Previdian,Confirmada
+CVE-2024-36401,Vista en señuelos de VulnCheck,Confirmada
+CVE-2023-48022,Vista en señuelos de VulnCheck,Confirmada
+CVE-2023-6021,Vista en señuelos de VulnCheck,Confirmada
+CVE-2022-2588,"En servidores de operadores, según SentinelOne",Media
+CVE-2022-1388,Citada por Hunt.io en una campaña contra defensa. Explotación sin confirmar,Sospecha
+CVE-2021-44228,Intentos contra señuelos de Previdian,Confirmada
+CVE-2021-22911,Vista en señuelos de VulnCheck,Confirmada
+CVE-2021-3156,"En un directorio abierto, según Censys",Media
+CVE-2020-14883,Intentos contra señuelos de Previdian,Confirmada
+CVE-2020-14882,Intentos contra señuelos de Previdian,Confirmada
+CVE-2019-17558,Vista en señuelos de VulnCheck,Confirmada
+CVE-2019-2725,Intentos contra señuelos de Previdian,Confirmada
+CVE-2017-12617,Intentos contra señuelos de Previdian,Confirmada
+CVE-2017-10271,Intentos contra señuelos de Previdian,Confirmada
+CVE-2017-9841,Intentos contra señuelos de Previdian,Confirmada
+CVE-2017-5638,Intentos contra señuelos de Previdian,Confirmada
+CVE-2014-8598,Vista en señuelos de VulnCheck,Confirmada
+CVE-2014-7146,Vista en señuelos de VulnCheck,Confirmada

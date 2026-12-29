@@ -1,0 +1,17 @@
+fecha,que_paso,detalle
+2026-07-26,ARTEX se publica en GitHub,Autor: Autumn-27. Licencia AGPL-3.0.
+2026-08,Primer uso malicioso conocido,El FBI sitúa el inicio en agosto; Exaforce fecha SILENT CLAIMANT el 27.
+2026-10-08,El autor retira el repositorio,La continuación en inglés pasaba de 6.900 forks en noviembre. Intezer cuenta 7.596 consolas nuevas después.
+2026-10-21,Microsoft liga a Storm-0940 con ConnectWise,Primer caso de cadena de suministro atribuido.
+2026-11-05,Censys cuenta 1.465 consolas y Check Point 2.557,1.608 de las de Check Point estaban vivas.
+2026-11-13,El FBI publica su FLASH,"Más de 1.600 consolas, 24 direcciones y técnicas ATT&CK."
+2026-11-19,Se conoce la intrusión en la Comisión Europea,La Comisión confirma la fuga de EU Academy el día 23. Politico cuenta que CERT-EU identificó ARTEX.
+2026-11-24,Aparece el bloque de 290 direcciones,Se registra a las 15:19 UTC con país Países Bajos y se anuncia a las 16:30 desde Polonia.
+2026-11-24,Quirónsalud confirma ARTEX en su intrusión,Primer caso de una empresa española que lo reconoce.
+2026-11-30,Portugal avisa de casos confirmados,Los servicios de información portugueses dicen que ya se ha usado contra víctimas del país.
+2026-12-05,Aviso público del FBI con 102 direcciones,Tres tienen registro español.
+2026-12-08,Microsoft corrige NemesIIS (CVE-2026-142748),"Fallo de IIS que, según varias firmas, se ha explotado con ARTEX."
+2026-12-10,CrowdStrike detalla la campaña de VAPOR PANDA,290 organizaciones en casi 60 países.
+2026-12-16,El Departamento de Justicia de EE. UU. confirma un incidente,No cita ARTEX. La relación la hacen investigadores y prensa.
+2026-12-23,SOCRadar publica los cinco servidores de operador,51 organismos de EE. UU. atacados o sondeados.
+2026-12-27,Nodus reúne 6.278 consolas y encuentra tres paneles ArtexFleet,Datos de este informe.
